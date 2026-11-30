@@ -57,13 +57,6 @@ I'm a Software Engineering student at the **University of Haripur, Pakistan**, w
 
 ---
 
-## GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zainabawan994&show_icons=true&hide_border=true&custom_title=GitHub%20Stats&bg_color=0E3B2E&title_color=E9B949&text_color=E9B949&icon_color=E9B949&ring_color=E9B949" alt="GitHub stats"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=zainabawan994&hide_border=true&background=0E3B2E&ring=E9B949&fire=E9B949&stroke=E9B949&currStreakNum=E9B949&currStreakLabel=E9B949&sideNums=E9B949&sideLabels=E9B949&dates=E9B949" alt="GitHub streak"/>
-</p>
-
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zainabawan994&bg_color=0E3B2E&color=E9B949&title_color=E9B949&line=E9B949&point=E9B949&area=true&area_color=E9B949&hide_border=true" alt="Contribution activity graph"/>
 </p>
