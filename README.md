@@ -57,12 +57,6 @@ I'm a Software Engineering student at the **University of Haripur, Pakistan**, w
 
 ---
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zainabawan994&bg_color=0E3B2E&color=E9B949&title_color=E9B949&line=E9B949&point=E9B949&area=true&area_color=E9B949&hide_border=true" alt="Contribution activity graph"/>
-</p>
-
----
-
 <p align="center"><i>Turning ideas into intelligent solutions, one project at a time.</i></p>
 
 <p align="center">
