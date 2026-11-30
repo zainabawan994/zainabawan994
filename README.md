@@ -1,8 +1,5 @@
 <!-- Palette: Pine #0E3B2E · Gold #E9B949 — to change the theme, find-and-replace these two hex codes -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0E3B2E&height=230&section=header&text=Zainab%20Bibi&fontSize=58&fontColor=E9B949&fontAlignY=36&desc=Software%20Engineering%20Student%20%E2%80%A2%20Machine%20Learning%20%26%20Explainable%20AI&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Zainab Bibi — Software Engineering Student, Machine Learning and Explainable AI"/>
-</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/zainab-bibi-b08810312/"><img src="https://img.shields.io/badge/LinkedIn-0E3B2E?style=for-the-badge&logo=linkedin&logoColor=E9B949" alt="LinkedIn"/></a>
