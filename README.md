@@ -1,187 +1,80 @@
-# Hi, I'm Zainab Bibi
+<!-- Palette: Pine #0E3B2E · Gold #E9B949 — to change the theme, find-and-replace these two hex codes -->
 
 <p align="center">
-  <img src="./assest/cover.jpg" alt="GitHub Banner" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0E3B2E&height=230&section=header&text=Zainab%20Bibi&fontSize=58&fontColor=E9B949&fontAlignY=36&desc=Software%20Engineering%20Student%20%E2%80%A2%20Machine%20Learning%20%26%20Explainable%20AI&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Zainab Bibi — Software Engineering Student, Machine Learning and Explainable AI"/>
 </p>
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/zainab-bibi-b08810312/"><img src="https://img.shields.io/badge/LinkedIn-0E3B2E?style=for-the-badge&logo=linkedin&logoColor=E9B949" alt="LinkedIn"/></a>
+  <a href="mailto:zainabawan3316@gmail.com"><img src="https://img.shields.io/badge/Email-0E3B2E?style=for-the-badge&logo=gmail&logoColor=E9B949" alt="Email"/></a>
+  <a href="https://github.com/zainabawan994"><img src="https://img.shields.io/badge/GitHub-0E3B2E?style=for-the-badge&logo=github&logoColor=E9B949" alt="GitHub"/></a>
+</p>
 
+## About
 
-</div>
+I'm a Software Engineering student at the **University of Haripur, Pakistan**, working where machine learning meets software engineering. My research looks at predicting software defects and making model decisions understandable with **Explainable AI (SHAP and LIME)**. Alongside research, I build responsive web applications and data dashboards.
+
+**Focus:** Machine Learning, Explainable AI, Data Analytics, Web Development
+**Currently learning:** Deep Learning, TensorFlow, React, AWS Cloud
+**Goal:** Become an AI Engineer building interpretable, real-world systems
+**Open to:** Software and AI projects where I can contribute and grow
 
 ---
 
-## 💫 About Me
+## Tech Stack
 
-🎓 Software Engineering student at **University of Haripur, Pakistan**
-
-💡 Passionate about **Machine Learning, Artificial Intelligence, Data Analytics, and Web Development**
-
-💻 I enjoy building responsive web applications and solving real-world problems through technology.
-
-🌱 Currently learning **Deep Learning, React, TensorFlow, and Explainable AI (XAI)**
-
-🚀 Looking for opportunities to contribute to impactful software and AI projects.
+| Area | Tools |
+|------|-------|
+| **Languages** | <img src="https://img.shields.io/badge/Python-0E3B2E?style=flat-square&logo=python&logoColor=E9B949"/> <img src="https://img.shields.io/badge/JavaScript-0E3B2E?style=flat-square&logo=javascript&logoColor=E9B949"/> <img src="https://img.shields.io/badge/C++-0E3B2E?style=flat-square&logo=cplusplus&logoColor=E9B949"/> <img src="https://img.shields.io/badge/HTML-0E3B2E?style=flat-square&logo=html5&logoColor=E9B949"/> <img src="https://img.shields.io/badge/CSS-0E3B2E?style=flat-square&logo=css&logoColor=E9B949"/> <img src="https://img.shields.io/badge/SQL-0E3B2E?style=flat-square&logo=postgresql&logoColor=E9B949"/> |
+| **Machine Learning** | <img src="https://img.shields.io/badge/TensorFlow-0E3B2E?style=flat-square&logo=tensorflow&logoColor=E9B949"/> <img src="https://img.shields.io/badge/Scikit--Learn-0E3B2E?style=flat-square&logo=scikitlearn&logoColor=E9B949"/> <img src="https://img.shields.io/badge/XGBoost-0E3B2E?style=flat-square"/> <img src="https://img.shields.io/badge/OpenCV-0E3B2E?style=flat-square&logo=opencv&logoColor=E9B949"/> <img src="https://img.shields.io/badge/SHAP%20%2F%20LIME-0E3B2E?style=flat-square"/> |
+| **Data** | <img src="https://img.shields.io/badge/Pandas-0E3B2E?style=flat-square&logo=pandas&logoColor=E9B949"/> <img src="https://img.shields.io/badge/NumPy-0E3B2E?style=flat-square&logo=numpy&logoColor=E9B949"/> <img src="https://img.shields.io/badge/Matplotlib-0E3B2E?style=flat-square"/> <img src="https://img.shields.io/badge/Power%20BI-0E3B2E?style=flat-square&logo=powerbi&logoColor=E9B949"/> <img src="https://img.shields.io/badge/Excel-0E3B2E?style=flat-square&logo=microsoftexcel&logoColor=E9B949"/> <img src="https://img.shields.io/badge/Jupyter-0E3B2E?style=flat-square&logo=jupyter&logoColor=E9B949"/> |
+| **Web** | <img src="https://img.shields.io/badge/React-0E3B2E?style=flat-square&logo=react&logoColor=E9B949"/> <img src="https://img.shields.io/badge/Tailwind%20CSS-0E3B2E?style=flat-square&logo=tailwindcss&logoColor=E9B949"/> <img src="https://img.shields.io/badge/Bootstrap-0E3B2E?style=flat-square&logo=bootstrap&logoColor=E9B949"/> <img src="https://img.shields.io/badge/WordPress-0E3B2E?style=flat-square&logo=wordpress&logoColor=E9B949"/> |
+| **Tools** | <img src="https://img.shields.io/badge/Git-0E3B2E?style=flat-square&logo=git&logoColor=E9B949"/> <img src="https://img.shields.io/badge/GitHub-0E3B2E?style=flat-square&logo=github&logoColor=E9B949"/> <img src="https://img.shields.io/badge/VS%20Code-0E3B2E?style=flat-square&logo=visualstudiocode&logoColor=E9B949"/> <img src="https://img.shields.io/badge/Google%20Colab-0E3B2E?style=flat-square&logo=googlecolab&logoColor=E9B949"/> |
 
 ---
 
-## 🛠️ Tech Stack
+## Research
 
-### 💻 Languages
+| Project | Summary | Stack |
+|---------|---------|-------|
+| **Explainable AI for Software Maintenance** | Uses SHAP and LIME to explain the predictions of an XGBoost model for software maintenance. | XGBoost, SHAP, LIME |
+| **SDLC Failure Detection** | Applies machine learning to predict software defects during the development lifecycle. | Python, Machine Learning |
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge"/>
+## Projects
+
+| Project | Summary | Stack |
+|---------|---------|-------|
+| **Disease Prediction Model** | Machine learning model that predicts diseases from healthcare data. | Python, Scikit-Learn, Pandas |
+| **Personal Portfolio** | Responsive website showcasing my projects and skills. | HTML, CSS, JavaScript |
+
+---
+
+## Experience
+
+| Role | Type |
+|------|------|
+| Frontend Development Intern | Internship |
+| WordPress Development Intern | Internship |
+| Python Development Intern | Internship |
+| Outreach Team Member, AWS Student Builders Group | Community |
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=zainabawan994&show_icons=true&hide_border=true&custom_title=GitHub%20Stats&bg_color=0E3B2E&title_color=E9B949&text_color=E9B949&icon_color=E9B949&ring_color=E9B949" alt="GitHub stats"/>
+  <img height="165" src="https://streak-stats.demolab.com?user=zainabawan994&hide_border=true&background=0E3B2E&ring=E9B949&fire=E9B949&stroke=E9B949&currStreakNum=E9B949&currStreakLabel=E9B949&sideNums=E9B949&sideLabels=E9B949&dates=E9B949" alt="GitHub streak"/>
 </p>
 
-### 🤖 Machine Learning & Data Science
-
-<p>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-006400?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-</p>
-
-### 🌐 Web Development
-
-<p>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
-</p>
-
-### 📊 Data Analytics
-
-<p>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-</p>
-
-### ⚙️ Tools
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white"/>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zainabawan994&bg_color=0E3B2E&color=E9B949&title_color=E9B949&line=E9B949&point=E9B949&area=true&area_color=E9B949&hide_border=true" alt="Contribution activity graph"/>
 </p>
 
 ---
 
-# 📈 GitHub Statistics
+<p align="center"><i>Turning ideas into intelligent solutions, one project at a time.</i></p>
 
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=zainabawan994&theme=tokyonight&show_icons=true&hide_border=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=zainabawan994&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=zainabawan994&theme=tokyonight&layout=compact&hide_border=true)
-
-</div>
-
----
-
-# 📊 Contribution Graph
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=zainabawan994&theme=tokyo-night)](https://github.com/zainabawan994)
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=zainabawan994&theme=tokyonight&margin-w=15&margin-h=15)
-
-</div>
-
----
-
-# 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|----------|-------------|--------------|
-| 🏥 Disease Prediction ML Model | Machine learning model for disease prediction using healthcare data. | Python, Scikit-Learn, Pandas |
-| 🌐 Personal Portfolio Website | Responsive portfolio showcasing projects and skills. | HTML, CSS, JavaScript |
-| 🔍 SDLC Failure Detection | Research on using machine learning for software defect prediction. | Python, ML |
-| 🧠 Explainable AI for Software Maintenance | Research using XGBoost with SHAP and LIME for model interpretability. | XGBoost, SHAP, LIME |
-
-
----
-
-# 💼 Experience
-
-- 💻 Frontend Development Internship
-- 🌐 WordPress Development Internship
-- 🐍 Python Development Internship
-- 🤝 Outreach Team Member — AWS Student Builders Group
-
----
-
-# 🌱 Currently Learning
-
-- Deep Learning
-- Explainable AI (XAI)
-- React.js
-- TensorFlow
-- Advanced Data Analytics
-- Cloud Computing (AWS)
-
----
-
-# 📫 Connect With Me
-
-<p align="left">
-
-<a href="https://github.com/zainabawan994">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/zainab-bibi-b08810312/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:zainabawan3316@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0E3B2E&height=110&section=footer" width="100%" alt=""/>
 </p>
-
----
-
-# 💡 Fun Facts
-
-✨ I enjoy building AI-powered applications.
-
-🌱 I believe in continuous learning and self-improvement.
-
-🎨 I like creating clean, modern, and responsive user interfaces.
-
-🚀 My goal is to become an AI Engineer and contribute to impactful projects.
-
----
-
-<div align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-![](https://github.com/zainabawan994)
-
-*"Turning ideas into intelligent solutions, one project at a time."*
-
-</div>
