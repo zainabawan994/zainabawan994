@@ -46,4 +46,3 @@ I'm a Software Engineering student at the **University of Haripur, Pakistan**, w
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0E3B2E&height=110&section=footer" width="100%" alt=""/>
 </p>
-is readme ko update kro mere information k sth or is ki styling wghra sb kro
